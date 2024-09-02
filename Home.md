@@ -10,10 +10,15 @@ const char* latitude = "YOUR_LATITUDE";
 const char* longitude = "YOUR_LONGITUDE"; 
 ```
 # Set the APRS server here
+### 3. Callsign without SSID
 ``` c++
 const char* call = "YOUR_CALL";
-const char* APRScall = "YOUR_CALL-13";
+```
+### 4. Callsign with SSID (recommend SSID -13)
+``` c++
+const char* APRScall = "YOUR_CALL-13";  
+```
+``` c++
 const char* APRSpassword = "YOUR_PASSWORD";
 const char* host = "euro.aprs2.net";    
-int port = 14580;
 ```
