@@ -1,6 +1,6 @@
 Welcome to the APRS-WX-Station wiki!
 
-# Enter your GPS location here
+# GPS location
 ### 1. Your latitude
 _for example in this format 5006.05N_
 ``` c++
@@ -11,7 +11,7 @@ _for example in this format 01426.92E_
 ``` c++
 const char* longitude = "YOUR_LONGITUDE"; 
 ```
-# Set the APRS server here
+# APRS server
 ### 3. Callsign without SSID
 ``` c++
 const char* call = "YOUR_CALL";
