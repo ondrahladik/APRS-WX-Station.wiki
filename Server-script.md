@@ -1,13 +1,17 @@
+### 1. DB server
 ``` php
-$servername = "YOUR_SERVER";               // DB server
+$servername = "YOUR_SERVER";
 ```
+### 2. DB user
 ``` php
-$username = "YOUR_USERNAME";               // DB user
+$username = "YOUR_USERNAME";
 ```
+### 3. DB pass
 ``` php
-$password = "YOUR_PASSWORD";               // DB pass
+$password = "YOUR_PASSWORD";               
 ```
+### 4. DB name
 ``` php
-$dbname = "YOUR_DBNAME";                   // DB name
+$dbname = "YOUR_DBNAME";
 ```
 
