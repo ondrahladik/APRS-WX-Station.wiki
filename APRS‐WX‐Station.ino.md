@@ -1,4 +1,5 @@
-**Don't forget to change to your values ​​in the code**
+**Don't forget to change to your values ​​in the code**  
+**Upload this code to your ESP8266**
 
 # GPS location
 ### 1. Your latitude
