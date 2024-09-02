@@ -31,3 +31,5 @@ the list of all servers is [here](https://www.aprs-is.net/aprsservers.aspx)
 ``` c++
 const char* host = "euro.aprs2.net";    
 ```
+# DB server
+# MQTT server
