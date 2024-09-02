@@ -42,7 +42,7 @@ const int dbServerPort = YOUR_PORT;
 ```
 ### 9. DB script path
 ``` c++
-const char* dbScriptPath = "YOUR_PATH"; 
+const char* dbScriptPath = "/wx_station.php";
 ```
 # MQTT server
 ### 10. MQTT server
