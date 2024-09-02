@@ -1,5 +1,3 @@
-**APRS-WX-Station.ino**  
-
 **Don't forget to change to your values ​​in the code**
 
 # GPS location
