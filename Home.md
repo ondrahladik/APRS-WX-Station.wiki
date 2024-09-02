@@ -58,3 +58,7 @@ const int mqttPort = YOUR_PORT;
 ``` c++
 const char* mqttTopic = "YOU_TOPIC"; 
 ```
+### 13. Altitude
+``` c++
+float altitude = 230; 
+```
