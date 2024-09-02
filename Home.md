@@ -26,7 +26,8 @@ _you can generate a password [here](https://www.ok1kky.cz/aprs-generator/)_
 ``` c++   
 const char* APRSpassword = "YOUR_PASSWORD";
 ```
-### 6.
+### 6. APRS server
+the list of all servers is [here](https://www.aprs-is.net/aprsservers.aspx))
 ``` c++
 const char* host = "euro.aprs2.net";    
 ```
