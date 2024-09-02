@@ -32,17 +32,17 @@ _the list of all servers is [here](https://www.aprs-is.net/aprsservers.aspx)_
 const char* host = "euro.aprs2.net";    
 ```
 # DB server
-### 7
+### 7. DB server
 ``` c++
-
+const char* dbServerIP = "YOUR_SERVER";
 ```
-### 8
+### 8. DB port
 ``` c++
-
+const int dbServerPort = YOUR_PORT;
 ```
-### 9
+### 9. DB script path
 ``` c++
-
+const char* dbScriptPath = "YOUR_PATH"; 
 ```
 # MQTT server
 ### 10. MQTT server
