@@ -1,4 +1,4 @@
-Welcome to the APRS-WX-Station wiki!
+**Don't forget to change to your values ​​in the code**
 
 # GPS location
 ### 1. Your latitude
