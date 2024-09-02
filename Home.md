@@ -33,9 +33,27 @@ const char* host = "euro.aprs2.net";
 ```
 # DB server
 ### 7
+``` c++
+
+```
 ### 8
+``` c++
+
+```
 ### 9
+``` c++
+
+```
 # MQTT server
 ### 10
+``` c++
+
+```
 ### 11
-### 12
+``` c++
+
+```
+### 12. MQTT topic
+``` c++
+const char* mqttTopic = "YOU_TOPIC"; 
+```
