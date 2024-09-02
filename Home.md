@@ -45,9 +45,9 @@ const char* host = "euro.aprs2.net";
 
 ```
 # MQTT server
-### 10
+### 10. MQTT server
 ``` c++
-
+const char* mqttServer = "YOUR_SERVER";
 ```
 ### 11. MQTT port
 _recommended port 1883_
