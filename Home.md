@@ -58,7 +58,7 @@ const int mqttPort = YOUR_PORT;
 ``` c++
 const char* mqttTopic = "YOU_TOPIC"; 
 ```
-#
+# ......
 ### 13. Your altitude
 _used to convert pressure to sea level pressure_
 ``` c++
