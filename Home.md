@@ -21,7 +21,8 @@ _recommend SSID -13_
 ``` c++
 const char* APRScall = "YOUR_CALL-13";  
 ```
-### 5.
+### 5. APRS password 
+_you can generate a password [here](https://www.ok1kky.cz/aprs-generator/)_
 ``` c++
 const char* APRSpassword = "YOUR_PASSWORD";
 const char* host = "euro.aprs2.net";    
