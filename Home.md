@@ -5,6 +5,6 @@ Welcome to the APRS-WX-Station wiki!
 const char* latitude = "YOUR_LATITUDE";
 const char* longitude = "YOUR_LONGITUDE"; 
 ```
-For example in this format 5006.05N, 01426.92E
+_For example in this format 5006.05N, 01426.92E_
 
 ### 2. Enter your GPS location here
