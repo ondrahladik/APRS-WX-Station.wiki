@@ -1,4 +1,6 @@
-**wx_station.php**
+**wx_station.php**  
+
+**Don't forget to change to your values ​​in the code**
 
 ### 1. DB server
 ``` php
