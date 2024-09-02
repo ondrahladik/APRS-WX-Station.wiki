@@ -27,7 +27,7 @@ _you can generate a password [here](https://www.ok1kky.cz/aprs-generator/)_
 const char* APRSpassword = "YOUR_PASSWORD";
 ```
 ### 6. APRS server
-the list of all servers is [here](https://www.aprs-is.net/aprsservers.aspx)
+_the list of all servers is [here](https://www.aprs-is.net/aprsservers.aspx)_
 ``` c++
 const char* host = "euro.aprs2.net";    
 ```
@@ -49,9 +49,10 @@ const char* host = "euro.aprs2.net";
 ``` c++
 
 ```
-### 11
+### 11. MQTT port
+_recommended port 1883_
 ``` c++
-
+const int mqttPort = YOUR_PORT; 
 ```
 ### 12. MQTT topic
 ``` c++
