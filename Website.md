@@ -17,4 +17,20 @@ $password = "YOUR_PASSWORD";
 ``` php
 $dbname = "YOUR_DBNAME";
 ```
-
+# info.html
+``` html
+    <table>
+        <tr>
+            <th>CALL</th>
+            <td><a href="https://aprs.fi/info/a/YOUR CALL" target="_BLANK">YOUR CALL</a></td>
+        </tr>
+        <tr>
+            <th>QTH</th>
+            <td>YOUR QTH</td>
+        </tr>
+        <tr>
+            <th>LOC</th>
+            <td>YOUR LOC</td>
+        </tr>
+    </table>
+```
